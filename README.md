@@ -2,7 +2,7 @@
 
 Repository pembelajaran HTML, CSS, Responsive Design, Web Accessibility, UI Components, dan Full Web Projects dari dua course Udemy yang disusun ke dalam **11 modul bertopik** dengan penamaan folder natural berurutan abjad (`core-html/` → `web-projects/`) + folder **`notes/`**.
 
-![HTML & CSS Mastery Banner](https://github.com/nuhptr/html-css-javascript-learn-udemy/assets/50306963/fcb17650-bb6e-4185-80d3-4567054fc774)
+![HTML & CSS Mastery Banner](<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/501784af-d0ff-4616-9e89-6004b8e324b5" />)
 
 ## Courses Covered & Origin Legend
 
