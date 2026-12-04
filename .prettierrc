@@ -1,9 +1,9 @@
 {
-    "singleQuote": false,
-    "tabWidth": 4,
-    "printWidth": 100,
-    "jsxSingleQuote": false,
-    "semi": false,
-    "htmlWhitespaceSensitivity": "ignore",
-    "bracketSameLine": true
+   "singleQuote": false,
+   "tabWidth": 3,
+   "printWidth": 100,
+   "jsxSingleQuote": false,
+   "semi": false,
+   "htmlWhitespaceSensitivity": "ignore",
+   "bracketSameLine": true
 }
